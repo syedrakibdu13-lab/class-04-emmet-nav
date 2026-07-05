@@ -1,0 +1,27 @@
+.banner{
+    display: flex;
+    background-color: lightblue;
+    padding: 20px;
+    align-items: center;
+}
+.banner-content{
+    flex: 1;
+}
+.banner-image img{
+    width: 50%;
+    align-items: right;
+}
+.banner-image{
+    flex: 1;
+}
+.banner-content button{
+    background-color: green;
+    color: white;
+    padding: 5px 20px;
+    border radius: 5px;
+    cursor: pointer;
+}
+.banner-content button:hover{
+    background-color: red;
+}
+    
